@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary Meta Tags -->
+    <title>Dayani Family Dentist | Dokter Gigi Profesional Polokarto Sukoharjo</title>
+    <meta name="description" content="Klinik gigi keluarga oleh dr. Septy Handayani. Layanan scaling, tambal, cabut gigi, veneer, ortodonti. Jl. KH.Muslich Blimbing 03/06, Wonorejo, Polokarto.">
+    <meta name="keywords" content="dokter gigi polokarto, klinik gigi wonorejo, dayani family dentist, dr septy handayani, blimbing, sukoharjo">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Dayani Family Dentist | Dokter Gigi Profesional Polokarto">
+    <meta property="og:description" content="Perawatan gigi keluarga oleh dr. Septy Handayani. Klinik nyaman di Blimbing, Wonorejo, Polokarto.">
+    <meta property="og:type" content="website">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            200: '#bfdbfe',
+                            300: '#93c5fd',
+                            400: '#60a5fa',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                        },
+                        dental: {
+                            50: '#fdf2f8',
+                            100: '#fce7f3',
+                            200: '#fbcfe8',
+                            300: '#f9a8d4',
+                            400: '#f472b6',
+                            500: '#ec4899',
+                            600: '#db2777',
+                            700: '#be185d',
+                            800: '#9d174d',
+                            900: '#831843',
+                        }
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        html { scroll-padding-top: 80px; }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        .floating {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        /* Before/After Slider */
+        .ba-container {
+            position: relative;
+            overflow: hidden;
+            cursor: ew-resize;
+        }
+        .ba-container img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .ba-after {
+            clip-path: inset(0 50% 0 0);
+        }
+        .ba-slider {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            width: 4px;
+            background: white;
+            transform: translateX(-50%);
+            cursor: ew-resize;
+            z-index: 10;
+            box-shadow: 0 0 10px rgba(0,0,0,0.5);
+        }
+        .ba-slider::after {
+            content: '⟷';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+            color: #db2777;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800 bg-white">
+
+    <!-- ==================== NAVIGATION ==================== -->
+    <nav class="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-sm shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-dental-500 rounded-full flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                        </svg>
+                    </div>
+                    <span class="text-2xl font-bold text-gray-900">Dayani<span class="text-dental-600">Dentist</span></span>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-600 hover:text-dental-600 transition font-medium">Home</a>
+                    <a href="#mengapa" class="text-gray-600 hover:text-dental-600 transition font-medium">Keunggulan</a>
+                    <a href="#layanan" class="text-gray-600 hover:text-dental-600 transition font-medium">Layanan</a>
+                    <a href="#proses" class="text-gray-600 hover:text-dental-600 transition font-medium">Proses</a>
+                    <a href="#galeri" class="text-gray-600 hover:text-dental-600 transition font-medium">Galeri</a>
+                    <a href="#testimoni" class="text-gray-600 hover:text-dental-600 transition font-medium">Testimoni</a>
+                    <a href="#kontak" class="text-gray-600 hover:text-dental-600 transition font-medium">Kontak</a>
+                </div>
+                
+                <!-- CTA Button -->
+                <div class="hidden md:block">
+                    <a href="https://wa.me/6282242009974" target="_blank" class="bg-dental-600 text-white px-6 py-3 rounded-lg hover:bg-dental-700 transition shadow-lg hover:shadow-xl font-semibold">
+                        Booking WhatsApp
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="md:hidden p-2 rounded-lg hover:bg-gray-100">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-3 space-y-3">
+                <a href="#home" class="block text-gray-600 hover:text-dental-600 font-medium py-2">Home</a>
+                <a href="#mengapa" class="block text-gray-600 hover:text-dental-600 font-medium py-2">Keunggulan</a>
+                <a href="#layanan" class="block text-gray-600 hover:text-dental-600 font-medium py-2">Layanan</a>
+                <a href="#proses" class="block text-gray-600 hover:text-dental-600 font-medium py-2">Proses</a>
+                <a href="#galeri" class="block text-gray-600 hover:text-dental-600 font-medium py-2">Galeri</a>
+                <a href="#testimoni" class="block text-gray-600 hover:text-dental-600 font-medium py-2">Testimoni</a>
+                <a href="#kontak" class="block text-gray-600 hover:text-dental-600 font-medium py-2">Kontak</a>
+                <a href="https://wa.me/6282242009974" target="_blank" class="block w-full text-center bg-dental-600 text-white px-6 py-3 rounded-lg hover:bg-dental-700 transition font-semibold">
+                    Booking WhatsApp
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="pt-28 pb-20 bg-gradient-to-br from-dental-50 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Left Content -->
+                <div>
+                    <span class="inline-block bg-dental-100 text-dental-700 px-4 py-2 rounded-full text-sm font-semibold mb-6">
+                        🦷 Klinik Gigi Keluarga di Polokarto
+                    </span>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6">
+                        Senyum Sehat<br>
+                        <span class="text-dental-600">Satu Keluarga</span>
+                    </h1>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        Dayani Family Dentist hadir untuk memberikan perawatan gigi terbaik bagi seluruh keluarga. Ditangani langsung oleh <strong>dr. Septy Handayani</strong> dengan peralatan modern dan suasana klinik yang nyaman.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 mb-8">
+                        <a href="https://wa.me/6282242009974" target="_blank" class="bg-dental-600 text-white px-8 py-4 rounded-lg hover:bg-dental-700 transition shadow-lg hover:shadow-xl text-center font-semibold text-lg flex items-center justify-center gap-2">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"/>
+                            </svg>
+                            Konsultasi Gratis
+                        </a>
+                        <a href="#layanan" class="border-2 border-dental-600 text-dental-600 px-8 py-4 rounded-lg hover:bg-dental-50 transition text-center font-semibold text-lg">
+                            Lihat Layanan
+                        </a>
+                    </div>
+                    
+                    <!-- Trust Badges -->
+                    <div class="flex flex-wrap gap-6 items-center text-sm text-gray-500">
+                        <div class="flex items-center gap-2">
+                            <svg class="w-5 h-5 text-dental-600" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span>500+ Pasien Puas</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <svg class="w-5 h-5 text-dental-600" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                            </svg>
+                            <span>Rating 4.9/5</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <svg class="w-5 h-5 text-dental-600" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+                            </svg>
+                            <span>Buka Senin-Sabtu</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Image -->
+                <div class="relative">
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+                        <!-- <div class="w-full h-[500px] bg-gradient-to-br from-dental-200 via-dental-100 to-white flex items-center justify-center">
+                            <div class="text-center">
+                                <svg class="w-24 h-24 text-dental-400 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                                </svg>
+                                <span class="text-3xl font-bold text-dental-300">Dayani</span>
+                                <span class="block text-lg text-dental-400">Family Dentist</span>
+                            </div>
+                        </div> -->
+                        <img src="assets/images/hero-img.jpg" 
+                            alt="Dayani Family Dentist - Klinik Gigi Polokarto" 
+                            class="w-full h-[500px] object-cover rounded-2xl">
+
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent"></div>
+                    </div>
+                    <!-- Floating Card -->
+                    <div class="absolute -bottom-6 -left-6 bg-white rounded-xl shadow-2xl p-4 flex items-center gap-3 floating">
+                        <div class="w-12 h-12 bg-dental-100 rounded-full flex items-center justify-center">
+                            <svg class="w-6 h-6 text-dental-600" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="text-sm text-gray-600">Status Praktik</div>
+                            <div class="font-bold text-green-600">Menerima Pasien</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== MENGAPA MEMILIH KAMI (NEW FROM GIGIGO) ==================== -->
+    <section id="mengapa" class="py-20 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-dental-600 font-semibold text-sm uppercase tracking-wider">Mengapa Memilih Kami</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-4 mb-6">
+                    Yang <span class="text-dental-600">Membedakan</span> Dayani Family Dentist
+                </h2>
+                <p class="text-gray-600 text-lg">
+                    Kami menghadirkan pengalaman perawatan gigi yang berbeda—lebih personal, nyaman, dan terpercaya untuk seluruh keluarga.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Card 1 -->
+                <div class="group bg-gradient-to-b from-dental-50 to-white rounded-2xl p-8 border border-dental-100 hover:border-dental-300 transition-all hover:shadow-xl text-center">
+                    <div class="w-16 h-16 bg-dental-100 rounded-2xl flex items-center justify-center mx-auto mb-5 group-hover:scale-110 transition-transform">
+                        <svg class="w-8 h-8 text-dental-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">Pelayanan Keluarga</h3>
+                    <p class="text-gray-500 text-sm">Melayani pasien dari anak-anak hingga lansia dengan pendekatan yang ramah dan sabar.</p>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="group bg-gradient-to-b from-dental-50 to-white rounded-2xl p-8 border border-dental-100 hover:border-dental-300 transition-all hover:shadow-xl text-center">
+                    <div class="w-16 h-16 bg-dental-100 rounded-2xl flex items-center justify-center mx-auto mb-5 group-hover:scale-110 transition-transform">
+                        <svg class="w-8 h-8 text-dental-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">Garansi Perawatan</h3>
+                    <p class="text-gray-500 text-sm">Hasil perawatan bergaransi. Bukti kepercayaan dan kualitas layanan kami.</p>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="group bg-gradient-to-b from-dental-50 to-white rounded-2xl p-8 border border-dental-100 hover:border-dental-300 transition-all hover:shadow-xl text-center">
+                    <div class="w-16 h-16 bg-dental-100 rounded-2xl flex items-center justify-center mx-auto mb-5 group-hover:scale-110 transition-transform">
+                        <svg class="w-8 h-8 text-dental-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">Lokasi Mudah</h3>
+                    <p class="text-gray-500 text-sm">Berada di Jl. KH.Muslich Blimbing, Wonorejo, mudah dijangkau dari berbagai arah.</p>
+                </div>
+                
+                <!-- Card 4 -->
+                <div class="group bg-gradient-to-b from-dental-50 to-white rounded-2xl p-8 border border-dental-100 hover:border-dental-300 transition-all hover:shadow-xl text-center">
+                    <div class="w-16 h-16 bg-dental-100 rounded-2xl flex items-center justify-center mx-auto mb-5 group-hover:scale-110 transition-transform">
+                        <svg class="w-8 h-8 text-dental-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">Harga Terjangkau</h3>
+                    <p class="text-gray-500 text-sm">Biaya perawatan transparan dan kompetitif. Tersedia paket perawatan keluarga.</p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PROFIL DOKTER ==================== -->
+    <section id="dokter" class="py-20 bg-gradient-to-br from-dental-50 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-dental-600 font-semibold text-sm uppercase tracking-wider">Dokter Kami</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-4 mb-6">
+                    Mengenal <span class="text-dental-600">dr. Septy Handayani</span>
+                </h2>
+                <p class="text-gray-600 text-lg">
+                    Dokter gigi profesional yang berdedikasi memberikan pelayanan terbaik untuk kesehatan gigi keluarga Anda.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center max-w-5xl mx-auto">
+                
+                <!-- Foto & Info Singkat -->
+                <div class="relative">
+                    <!-- Foto Placeholder dengan Gradient -->
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
+                        
+                        <img src="assets/images/drg-septi.png" 
+                            alt="dr. Septy Handayani - Dayani Family Dentist" 
+                            class="w-full h-[450px] object-cover rounded-3xl">
+                    </div>
+                    
+                    <!-- Badge Pengalaman -->
+                    <div class="absolute -bottom-4 -right-4 bg-white rounded-2xl shadow-2xl p-4 border border-dental-100 floating">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-dental-600">10+</div>
+                            <div class="text-xs text-gray-500">Tahun<br>Pengalaman</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Badge Pasien -->
+                    <div class="absolute -top-4 -left-4 bg-white rounded-2xl shadow-2xl p-3 border border-dental-100">
+                        <div class="flex items-center gap-2">
+                            <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center">
+                                <svg class="w-4 h-4 text-green-600" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <span class="text-xs text-gray-600 font-semibold">Tersedia</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Detail Profil -->
+                <div>
+                    <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+                        dr. Septy Handayani
+                    </h3>
+                    <p class="text-dental-600 font-semibold mb-6">Dokter Gigi Umum | Pemilik Dayani Family Dentist</p>
+                    
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        dr. Septy Handayani adalah dokter gigi profesional yang berdedikasi memberikan pelayanan kesehatan gigi terbaik untuk masyarakat Wonorejo, Polokarto, dan sekitarnya. Dengan pendekatan yang ramah dan sabar, beliau memastikan setiap pasien—dari anak-anak hingga lansia—merasa nyaman selama perawatan.
+                    </p>
+                    
+                    <!-- Kualifikasi -->
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-dental-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-dental-600" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Pendidikan</h4>
+                                <p class="text-gray-500 text-sm">Lulusan Fakultas Kedokteran Gigi terkemuka dengan predikat memuaskan</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-dental-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-dental-600" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Sertifikasi</h4>
+                                <p class="text-gray-500 text-sm">Memiliki STR aktif dan tergabung dalam organisasi profesi kedokteran gigi Indonesia</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-dental-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-dental-600" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Ratusan Pasien Puas</h4>
+                                <p class="text-gray-500 text-sm">Telah menangani banyak pasien dengan pendekatan personal dan hasil memuaskan</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- CTA -->
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="https://wa.me/6282242009974" target="_blank" class="bg-dental-600 text-white px-8 py-4 rounded-lg hover:bg-dental-700 transition shadow-lg hover:shadow-xl text-center font-semibold">
+                            Chat Dokter Langsung
+                        </a>
+                        <a href="#testimoni" class="border-2 border-dental-600 text-dental-600 px-8 py-4 rounded-lg hover:bg-dental-50 transition text-center font-semibold">
+                            Lihat Testimoni
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== LAYANAN SECTION ==================== -->
+    <section id="layanan" class="py-20 bg-gradient-to-br from-gray-50 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-dental-600 font-semibold text-sm uppercase tracking-wider">Layanan Kami</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-4 mb-6">
+                    Perawatan Gigi <span class="text-dental-600">Terlengkap</span>
+                </h2>
+                <p class="text-gray-600 text-lg">
+                    Dayani Family Dentist menyediakan berbagai layanan perawatan gigi dengan peralatan modern oleh dr. Septy Handayani.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Service 1: Scaling -->
+                <div class="group bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-dental-200">
+                    <div class="w-14 h-14 bg-dental-100 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <span class="text-3xl">🦷</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Scaling Gigi</h3>
+                    <p class="text-gray-600 mb-4">Membersihkan karang gigi dan plak dengan ultrasonic scaler modern. Hasil bersih maksimal.</p>
+                    <div class="flex items-center justify-between border-t border-gray-100 pt-4">
+                        <span class="text-dental-600 font-bold">Mulai Rp 200.000</span>
+                        <a href="https://wa.me/6282242009974" class="text-xs text-dental-600 hover:text-dental-700 font-semibold flex items-center gap-1">Booking →</a>
+                    </div>
+                </div>
+
+                <!-- Service 2: Tambal -->
+                <div class="group bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-dental-200">
+                    <div class="w-14 h-14 bg-dental-100 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <span class="text-3xl">🔧</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Tambal Gigi</h3>
+                    <p class="text-gray-600 mb-4">Bahan komposit berkualitas. Warna natural, tahan lama, dan rapi.</p>
+                    <div class="flex items-center justify-between border-t border-gray-100 pt-4">
+                        <span class="text-dental-600 font-bold">Mulai Rp 350.000</span>
+                        <a href="https://wa.me/6282242009974" class="text-xs text-dental-600 hover:text-dental-700 font-semibold flex items-center gap-1">Booking →</a>
+                    </div>
+                </div>
+
+                <!-- Service 3: Cabut Gigi -->
+                <div class="group bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-dental-200">
+                    <div class="w-14 h-14 bg-dental-100 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <span class="text-3xl">💎</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Cabut Gigi</h3>
+                    <p class="text-gray-600 mb-4">Prosedur aman dengan anestesi. Minim nyeri, pemulihan cepat.</p>
+                    <div class="flex items-center justify-between border-t border-gray-100 pt-4">
+                        <span class="text-dental-600 font-bold">Mulai Rp 400.000</span>
+                        <a href="https://wa.me/6282242009974" class="text-xs text-dental-600 hover:text-dental-700 font-semibold flex items-center gap-1">Booking →</a>
+                    </div>
+                </div>
+
+                <!-- Service 4: Veneer -->
+                <div class="group bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-dental-200">
+                    <div class="w-14 h-14 bg-dental-100 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <span class="text-3xl">✨</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Veneer Gigi</h3>
+                    <p class="text-gray-600 mb-4">Lapisan porselen tipis untuk senyum sempurna. Warna natural, bentuk ideal.</p>
+                    <div class="flex items-center justify-between border-t border-gray-100 pt-4">
+                        <span class="text-dental-600 font-bold">Mulai Rp 2.500.000</span>
+                        <a href="https://wa.me/6282242009974" class="text-xs text-dental-600 hover:text-dental-700 font-semibold flex items-center gap-1">Booking →</a>
+                    </div>
+                </div>
+
+                <!-- Service 5: Ortodonti -->
+                <div class="group bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-dental-200">
+                    <div class="w-14 h-14 bg-dental-100 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <span class="text-3xl">😁</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Ortodonti (Behel)</h3>
+                    <p class="text-gray-600 mb-4">Koreksi gigi berjejal. Tersedia metal, keramik, dan clear aligner.</p>
+                    <div class="flex items-center justify-between border-t border-gray-100 pt-4">
+                        <span class="text-dental-600 font-bold">Mulai Rp 7.500.000</span>
+                        <a href="https://wa.me/6282242009974" class="text-xs text-dental-600 hover:text-dental-700 font-semibold flex items-center gap-1">Booking →</a>
+                    </div>
+                </div>
+
+                <!-- Service 6: Perawatan Anak -->
+                <div class="group bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-dental-200">
+                    <div class="w-14 h-14 bg-dental-100 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <span class="text-3xl">👶</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Perawatan Gigi Anak</h3>
+                    <p class="text-gray-600 mb-4">Pendekatan khusus untuk anak. Suasana nyaman, dokter ramah, anak tidak takut.</p>
+                    <div class="flex items-center justify-between border-t border-gray-100 pt-4">
+                        <span class="text-dental-600 font-bold">Mulai Rp 150.000</span>
+                        <a href="https://wa.me/6282242009974" class="text-xs text-dental-600 hover:text-dental-700 font-semibold flex items-center gap-1">Booking →</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="https://wa.me/6282242009974" target="_blank" class="inline-flex items-center gap-2 bg-dental-600 text-white px-10 py-5 rounded-lg hover:bg-dental-700 transition shadow-xl font-semibold text-lg">
+                    Konsultasi Gratis Sekarang
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PROSES PERAWATAN (NEW) ==================== -->
+    <section id="proses" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-dental-600 font-semibold text-sm uppercase tracking-wider">Proses Mudah</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-4 mb-6">
+                    4 Langkah Menuju <span class="text-dental-600">Senyum Sehat</span>
+                </h2>
+            </div>
+            
+            <div class="grid md:grid-cols-4 gap-6">
+                <!-- Step 1 -->
+                <div class="text-center group">
+                    <div class="w-16 h-16 bg-dental-100 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform relative">
+                        <span class="text-2xl font-bold text-dental-600">1</span>
+                    </div>
+                    <h4 class="font-bold text-gray-900 mb-2">Konsultasi</h4>
+                    <p class="text-sm text-gray-500">Ceritakan keluhan Anda via WhatsApp atau langsung ke klinik.</p>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="text-center group">
+                    <div class="w-16 h-16 bg-dental-100 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform relative">
+                        <span class="text-2xl font-bold text-dental-600">2</span>
+                    </div>
+                    <h4 class="font-bold text-gray-900 mb-2">Pemeriksaan</h4>
+                    <p class="text-sm text-gray-500">Dokter memeriksa kondisi gigi dan memberikan diagnosis.</p>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="text-center group">
+                    <div class="w-16 h-16 bg-dental-100 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform relative">
+                        <span class="text-2xl font-bold text-dental-600">3</span>
+                    </div>
+                    <h4 class="font-bold text-gray-900 mb-2">Perawatan</h4>
+                    <p class="text-sm text-gray-500">Prosedur dilakukan dengan peralatan modern dan steril.</p>
+                </div>
+                
+                <!-- Step 4 -->
+                <div class="text-center group">
+                    <div class="w-16 h-16 bg-dental-100 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform relative">
+                        <span class="text-2xl font-bold text-dental-600">4</span>
+                    </div>
+                    <h4 class="font-bold text-gray-900 mb-2">Kontrol</h4>
+                    <p class="text-sm text-gray-500">Jadwal kontrol rutin untuk memastikan hasil optimal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== GALERI BEFORE/AFTER (NEW INTERACTIVE) ==================== -->
+    <section id="galeri" class="py-20 bg-gradient-to-br from-gray-50 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-dental-600 font-semibold text-sm uppercase tracking-wider">Galeri</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-4 mb-6">
+                    <span class="text-dental-600">Transformasi</span> Senyum Pasien
+                </h2>
+                <p class="text-gray-600 text-lg">Hasil nyata perawatan di Dayani Family Dentist. Geser untuk lihat perbedaan.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                
+                <!-- Before/After 1: Scaling -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+                    <div class="ba-container h-56 relative" data-offset="55">
+                        <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=600" alt="Before Scaling" class="ba-before w-full h-full object-cover">
+                        <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600" alt="After Scaling" class="ba-after">
+                        <div class="ba-slider"></div>
+                        <div class="absolute top-2 left-2 bg-red-500 text-white text-xs px-2 py-1 rounded">Sebelum</div>
+                        <div class="absolute top-2 right-2 bg-green-500 text-white text-xs px-2 py-1 rounded">Sesudah</div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-gray-900">Scaling & Polishing</h4>
+                        <p class="text-sm text-gray-500">Gigi bersih dari karang, lebih putih alami.</p>
+                    </div>
+                </div>
+                
+                <!-- Before/After 2: Veneer -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100">
+                    <div class="ba-container h-56 relative" data-offset="45">
+                        <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=600" alt="Before Veneer" class="ba-before w-full h-full object-cover">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600" alt="After Veneer" class="ba-after">
+                        <div class="ba-slider"></div>
+                        <div class="absolute top-2 left-2 bg-red-500 text-white text-xs px-2 py-1 rounded">Sebelum</div>
+                        <div class="absolute top-2 right-2 bg-green-500 text-white text-xs px-2 py-1 rounded">Sesudah</div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-gray-900">Veneer Porselen</h4>
+                        <p class="text-sm text-gray-500">Senyum sempurna dengan veneer estetik.</p>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TESTIMONI ==================== -->
+    <section id="testimoni" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-dental-600 font-semibold text-sm uppercase tracking-wider">Testimoni</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-4 mb-6">
+                    Cerita <span class="text-dental-600">Pasien</span> Kami
+                </h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-gradient-to-br from-dental-50 to-white rounded-2xl p-6 border border-dental-100">
+                    <div class="flex text-yellow-400 mb-3">★★★★★</div>
+                    <p class="text-gray-700 text-sm mb-4 italic">"Dokter Septy ramah banget! Anak saya yang biasanya takut ke dokter gigi jadi nyaman. Perawatannya juga telaten."</p>
+                    <div class="font-bold text-gray-900 text-sm">- Ibu Rahmawati</div>
+                    <div class="text-xs text-gray-500">Wonorejo, Polokarto</div>
+                </div>
+                <div class="bg-gradient-to-br from-dental-50 to-white rounded-2xl p-6 border border-dental-100">
+                    <div class="flex text-yellow-400 mb-3">★★★★★</div>
+                    <p class="text-gray-700 text-sm mb-4 italic">"Scaling di sini bersih banget. Harganya juga terjangkau. Lokasinya dekat dari rumah saya di Blimbing."</p>
+                    <div class="font-bold text-gray-900 text-sm">- Pak Sutrisno</div>
+                    <div class="text-xs text-gray-500">Blimbing, Polokarto</div>
+                </div>
+                <div class="bg-gradient-to-br from-dental-50 to-white rounded-2xl p-6 border border-dental-100">
+                    <div class="flex text-yellow-400 mb-3">★★★★★</div>
+                    <p class="text-gray-700 text-sm mb-4 italic">"Veneer gigi saya hasilnya natural banget! Sekarang saya lebih pede senyum. Terima kasih Dayani Family Dentist!"</p>
+                    <div class="font-bold text-gray-900 text-sm">- Mbak Dian</div>
+                    <div class="text-xs text-gray-500">Sukoharjo</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer id="kontak" class="bg-gray-900 text-white pt-20 pb-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-12 mb-16">
+                
+                <!-- Brand -->
+                <div>
+                    <div class="flex items-center space-x-2 mb-6">
+                        <div class="w-10 h-10 bg-dental-500 rounded-full flex items-center justify-center">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                            </svg>
+                        </div>
+                        <span class="text-2xl font-bold text-white">Dayani<span class="text-dental-400">Dentist</span></span>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed mb-6">
+                        Klinik gigi keluarga oleh dr. Septy Handayani. Melayani perawatan gigi profesional untuk seluruh keluarga dengan suasana nyaman dan ramah.
+                    </p>
+                    <div class="flex gap-3">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-dental-600 transition">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-dental-600 transition">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Kontak -->
+                <div>
+                    <h3 class="text-lg font-bold mb-6">Hubungi Dayani Family Dentist</h3>
+                    <div class="space-y-4 text-gray-400">
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 text-dental-400 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                            <div>
+                                <p class="font-semibold text-white">Alamat</p>
+                                <p>Jl. KH.Muslich Blimbing 03/06, Wonorejo, Kec. Polokarto, Kab. Sukoharjo</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 text-dental-400 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                            </svg>
+                            <div>
+                                <p class="font-semibold text-white">WhatsApp</p>
+                                <p>0822-4200-9974</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 text-dental-400 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            <div>
+                                <p class="font-semibold text-white">Jam Praktik</p>
+                                <p>Senin - Sabtu: 08:00 - 20:00</p>
+                                <p>Minggu: 09:00 - 15:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Maps & CTA -->
+                <div>
+                    <h3 class="text-lg font-bold mb-6">Lokasi Kami</h3>
+                    <div class="rounded-xl overflow-hidden mb-6 h-48 bg-gray-800">
+                        <a href="https://maps.google.com/?q=Jl+KH+Muslich+Blimbing+0306+Wonorejo+Polokarto+Sukoharjo" target="_blank" class="w-full h-full flex items-center justify-center text-gray-400 text-sm hover:text-white transition">
+                            <div class="text-center">
+                                <svg class="w-12 h-12 mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                </svg>
+                                Buka di Google Maps
+                            </div>
+                        </a>
+                    </div>
+                    <a href="https://wa.me/6282242009974" target="_blank" class="w-full bg-dental-600 text-white px-6 py-4 rounded-lg hover:bg-dental-700 transition shadow-lg hover:shadow-xl text-center font-semibold flex items-center justify-center gap-2">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"/>
+                        </svg>
+                        Chat WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-6 text-center text-gray-500 text-sm">
+                <p>&copy; 2026 Dayani Family Dentist. All rights reserved. | dr. Septy Handayani</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        const menuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = menuButton.querySelector('svg');
+            if (mobileMenu.classList.contains('hidden')) {
+                icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>';
+            } else {
+                icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>';
+            }
+        });
+
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                const icon = menuButton.querySelector('svg');
+                icon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>';
+            });
+        });
+
+        // Before/After Slider
+        document.querySelectorAll('.ba-container').forEach(container => {
+            const slider = container.querySelector('.ba-slider');
+            const after = container.querySelector('.ba-after');
+            let isDragging = false;
+
+            const updateSlider = (x) => {
+                const rect = container.getBoundingClientRect();
+                let percent = ((x - rect.left) / rect.width) * 100;
+                percent = Math.max(5, Math.min(95, percent));
+                after.style.clipPath = `inset(0 ${100 - percent}% 0 0)`;
+                slider.style.left = percent + '%';
+            };
+
+            slider.addEventListener('mousedown', () => isDragging = true);
+            window.addEventListener('mouseup', () => isDragging = false);
+            window.addEventListener('mousemove', (e) => {
+                if (!isDragging) return;
+                updateSlider(e.clientX);
+            });
+
+            slider.addEventListener('touchstart', () => isDragging = true);
+            window.addEventListener('touchend', () => isDragging = false);
+            window.addEventListener('touchmove', (e) => {
+                if (!isDragging) return;
+                updateSlider(e.touches[0].clientX);
+            });
+
+            // Initial position
+            const offset = container.dataset.offset || 50;
+            const rect = container.getBoundingClientRect();
+            after.style.clipPath = `inset(0 ${100 - offset}% 0 0)`;
+            slider.style.left = offset + '%';
+        });
+    </script>
+</body>
+</html>
